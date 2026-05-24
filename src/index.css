@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-sand-50 font-sans text-stone-900 antialiased;
+  }
+
+  [id="about"],
+  [id="dentist"],
+  [id="veneers"],
+  [id="smile-makeover"],
+  [id="whitening"],
+  [id="invisalign"],
+  [id="implants"] {
+    scroll-margin-top: 6rem;
+  }
+
+  ::selection {
+    @apply bg-sand-300 text-stone-950;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-panel {
+    @apply border border-white/40 bg-white/60 shadow-glass backdrop-blur-glass;
+  }
+
+  .glass-input {
+    @apply border border-stone-900/10 bg-white/50 backdrop-blur-md transition-all duration-500 ease-luxury;
+  }
+
+  .glass-input:focus {
+    @apply border-stone-900/20 bg-white/80 outline-none ring-0;
+  }
+
+  .editorial-line {
+    @apply h-px w-12 bg-stone-900/20;
+  }
+
+  .image-reveal {
+    @apply overflow-hidden;
+  }
+
+  .image-reveal img {
+    @apply transition-transform duration-[1.4s] ease-luxury;
+  }
+
+  .image-reveal:hover img {
+    @apply scale-[1.03];
+  }
+}
